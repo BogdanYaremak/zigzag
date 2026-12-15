@@ -223,7 +223,7 @@ msgstr "Контурне заповнення"
 
 #: src/studio/commands.rs src/studio/widgets.rs
 msgid "Blanket"
-msgstr "Обметувальний шов"
+msgstr "Обметка"
 
 #: src/studio/commands.rs src/studio/widgets.rs
 msgid "Appliqué"
@@ -5748,7 +5748,7 @@ msgstr "Крок між рядами: що менший крок, то вища 
 
 #: src/studio/dock.rs
 msgid "Fade"
-msgstr "Градієнт щільності"
+msgstr "Градієнт"
 
 #: src/studio/dock.rs src/studio/layout.rs src/studio/lettering.rs
 msgid "Flip"
@@ -5772,7 +5772,7 @@ msgstr "Найдовший стібок у ряду"
 
 #: src/studio/dock.rs
 msgid "Pull comp."
-msgstr "Комп. стягування"
+msgstr "Компенсація"
 
 #: src/studio/dock.rs
 msgid "Extends rows at the edges to counter fabric pulling in"
@@ -5805,7 +5805,7 @@ msgstr "Рекомендований настил для цієї тканини
 
 #: src/studio/dock.rs
 msgid "Inset"
-msgstr "Внутрішній відступ"
+msgstr "Внутр. відступ"
 
 #: src/studio/dock.rs
 msgid "How far inside the edge the underlay runs; 0 puts it on the edge"
@@ -5964,7 +5964,7 @@ msgstr "1"
 
 #: src/studio/dock.rs src/studio/layout.rs
 msgid "Position"
-msgstr "Розташування"
+msgstr "Позиція"
 
 #: src/studio/dock.rs
 msgid "Where the satin sits on the edge: 0 all outside, 50 centered, 100 all inside. On an open line, 100 is left of the way it was drawn"
@@ -6644,11 +6644,11 @@ msgstr "Закрити (Esc)"
 
 #: src/studio/layout.rs
 msgid "W"
-msgstr "Ширина"
+msgstr "Ш"
 
 #: src/studio/layout.rs
 msgid "H"
-msgstr "Висота"
+msgstr "В"
 
 #: src/studio/layout.rs
 msgid "Reference point: X and Y show this point; resizing keeps it in place"
