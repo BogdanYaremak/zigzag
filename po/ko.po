@@ -2256,6 +2256,34 @@ msgstr[0] "레이어 {n}개"
 msgid "Moved {what} in the sewing order."
 msgstr "{what}: 자수 순서를 이동했습니다."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "기준점"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "중앙"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "교차점"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "패스"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "정렬"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "가로"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "세로"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "작은 그림(선)과 그것으로 채울 도형을 선택하세요."

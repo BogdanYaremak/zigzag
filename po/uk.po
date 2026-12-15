@@ -2290,6 +2290,34 @@ msgstr[2] "Шарів: {n}"
 msgid "Moved {what} in the sewing order."
 msgstr "Змінено позицію {what} у послідовності вишивання."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "точка"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "центр"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "перетин"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "контур"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "вирівнювання"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "горизонталь"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "вертикаль"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Виділіть невеликий рисунок (лінію) та фігури, які потрібно ним заповнити."

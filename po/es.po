@@ -2262,6 +2262,34 @@ msgstr[1] "{n} capas"
 msgid "Moved {what} in the sewing order."
 msgstr "{what} movido en el orden de bordado."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "punto de ancla"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "centro"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "intersección"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "trazado"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "alineación"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "horizontal"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "vertical"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Selecciona un dibujo pequeño (una línea) y las formas que rellenar con él."

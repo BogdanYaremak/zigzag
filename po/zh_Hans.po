@@ -2256,6 +2256,34 @@ msgstr[0] "{n} 个图层"
 msgid "Moved {what} in the sewing order."
 msgstr "已在刺绣顺序中移动{what}。"
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "锚点"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "中心"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "交点"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "路径"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "对齐"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "水平"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "垂直"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "选择一个小图形（线条）和要用它填充的形状。"

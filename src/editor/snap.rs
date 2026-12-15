@@ -608,7 +608,16 @@ impl Workspace {
             overlay.marks.push(Mark::Label {
                 at: q + Vec2::new(8.0, -8.0),
                 anchor: Align2::LEFT_BOTTOM,
-                text: label.to_string(),
+                text: match label {
+                    "anchor" => crate::tr!("anchor").to_string(),
+                    "center" => crate::tr!("center").to_string(),
+                    "intersect" => crate::tr!("intersect").to_string(),
+                    "path" => crate::tr!("path").to_string(),
+                    "align" => crate::tr!("align").to_string(),
+                    "horizontal" => crate::tr!("horizontal").to_string(),
+                    "vertical" => crate::tr!("vertical").to_string(),
+                    _ => label.to_string(),
+                },
                 size: 11.0,
                 color: Color32::WHITE,
                 fill: MAGENTA,

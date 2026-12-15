@@ -2260,6 +2260,34 @@ msgstr[1] "{n} Ebenen"
 msgid "Moved {what} in the sewing order."
 msgstr "{what} in der Stickreihenfolge verschoben."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "Ankerpunkt"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "Mitte"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "Schnittpunkt"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "Pfad"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "Ausrichtung"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "horizontal"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "vertikal"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Wähle eine kleine Zeichnung (eine Linie) und die Formen, die damit gefüllt werden sollen."

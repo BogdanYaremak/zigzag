@@ -2262,6 +2262,34 @@ msgstr[1] "{n} lagen"
 msgid "Moved {what} in the sewing order."
 msgstr "{what} verplaatst in de borduurvolgorde."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "ankerpunt"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "midden"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "snijpunt"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "pad"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "uitlijning"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "horizontaal"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "verticaal"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Selecteer een kleine tekening (een lijn) en de vormen om ermee te vullen."

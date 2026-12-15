@@ -2262,6 +2262,34 @@ msgstr[1] "{n} katman"
 msgid "Moved {what} in the sewing order."
 msgstr "{what} dikiş sırasında taşındı."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "bağlantı noktası"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "orta"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "kesişim"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "yol"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "hizalama"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "yatay"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "dikey"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Küçük bir çizim (bir çizgi) ve onunla doldurulacak şekilleri seçin."

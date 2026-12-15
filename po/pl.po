@@ -2268,6 +2268,34 @@ msgstr[2] "{n} warstw"
 msgid "Moved {what} in the sewing order."
 msgstr "Przeniesiono {what} w kolejności haftowania."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "punkt kontrolny"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "środek"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "przecięcie"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "ścieżka"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "wyrównanie"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "poziomo"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "pionowo"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Zaznacz mały rysunek (linię) i kształty, które mają być nim wypełnione."

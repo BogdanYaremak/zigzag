@@ -2256,6 +2256,34 @@ msgstr[0] "{n} 個のレイヤー"
 msgid "Moved {what} in the sewing order."
 msgstr "{what}の縫製順を移動しました。"
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "アンカーポイント"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "中央"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "交点"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "パス"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "整列"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "水平方向"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "垂直方向"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "小さな描画（線）と、それで塗りつぶすシェイプを選択してください。"

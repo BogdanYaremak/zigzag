@@ -2262,6 +2262,34 @@ msgstr[1] "{n} livelli"
 msgid "Moved {what} in the sewing order."
 msgstr "{what} spostato nell'ordine di ricamo."
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr "punto di ancoraggio"
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr "centro"
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr "intersezione"
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr "tracciato"
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr "allineamento"
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr "orizzontale"
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr "verticale"
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr "Seleziona un piccolo disegno (una linea) e le forme da riempire con esso."

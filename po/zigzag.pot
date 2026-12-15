@@ -2259,6 +2259,34 @@ msgstr[1] ""
 msgid "Moved {what} in the sewing order."
 msgstr ""
 
+#: src/editor/snap.rs
+msgid "anchor"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "center"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "intersect"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "path"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "align"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "horizontal"
+msgstr ""
+
+#: src/editor/snap.rs
+msgid "vertical"
+msgstr ""
+
 #: src/editor/tools/agent.rs
 msgid "Select a small drawing (a line) and the shapes to fill with it."
 msgstr ""
