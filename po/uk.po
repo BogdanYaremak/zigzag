@@ -11184,7 +11184,7 @@ msgstr "+{n}"
 
 #: src/studio/trace_ui.rs
 msgid "Photo"
-msgstr "Фотографія"
+msgstr "Фото"
 
 #: src/studio/trace_ui.rs
 msgid "Colors"
@@ -11192,19 +11192,19 @@ msgstr "Кольори"
 
 #: src/studio/trace_ui.rs
 msgid "Ignore specks"
-msgstr "Ігнорувати дрібні елементи"
+msgstr "Без цяток"
 
 #: src/studio/trace_ui.rs
 msgid "Remove white background"
-msgstr "Видалити білий фон"
+msgstr "Без білого фону"
 
 #: src/studio/trace_ui.rs
 msgid "Sew thin lines as lines"
-msgstr "Вишивати тонкі лінії строчкою"
+msgstr "Тонкі лінії строчкою"
 
 #: src/studio/trace_ui.rs
 msgid "Order for sewing"
-msgstr "Упорядкувати для вишивання"
+msgstr "Порядок вишивання"
 
 #: src/studio/trace_ui.rs
 msgid "Areas first, then outlines, then the border, each thread in one go and its pieces one object: fewer thread changes and trims. Off: every traced piece its own object, in the order traced: the most detail, and more changes and trims."
@@ -11216,7 +11216,7 @@ msgstr "До"
 
 #: src/studio/trace_ui.rs
 msgid "mm wide"
-msgstr "мм шириною"
+msgstr "мм ширина"
 
 #: src/studio/trace_ui.rs
 msgid "Flat logos trace best: a few solid colors, crisp edges. Photos are posterized."
