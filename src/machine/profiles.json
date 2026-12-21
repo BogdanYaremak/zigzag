@@ -1107,6 +1107,39 @@
       "tested": false
     },
     {
+      "id": "bai-the-vision",
+      "brand": "BAi",
+      "name": "BAi The Vision (15-needle)",
+      "hoops": ["500x400", "390x390", "290x290"],
+      "default_hoop": "500x400",
+      "spm": 1200,
+      "format": "dst",
+      "source": "BAi's The Vision (V22) specifications (bai.store/details/THEVISION, ibaima.com): 500 × 400 mm maximum embroidery field, 390 × 390 and 290 × 290 mm square hoops (its round 90, 120, 150 and 210 mm tubular hoops left out until circular fields are checked), up to 1,200 spm (950 spm on caps); reads DST and DSB (ZigZag writes DST). Untested from ZigZag.",
+      "tested": false
+    },
+    {
+      "id": "bai-the-vision-2-head",
+      "brand": "BAi",
+      "name": "BAi The Vision 2-Head (15-needle)",
+      "hoops": ["500x400", "390x390", "290x290"],
+      "default_hoop": "500x400",
+      "spm": 1200,
+      "format": "dst",
+      "source": "BAi's The Vision 2-Head (V22-2) specifications (bai.store/details/THEVISION2Heads, ibaima.com): 500 × 400 mm maximum embroidery field per head, 390 × 390 and 290 × 290 mm square hoops (its round 90, 120, 150 and 210 mm tubular hoops left out until circular fields are checked), up to 1,200 spm (950 spm on caps); reads DST and DSB (ZigZag writes DST). Untested from ZigZag.",
+      "tested": false
+    },
+    {
+      "id": "bai-the-mirror",
+      "brand": "BAi",
+      "name": "BAi The Mirror (15-needle)",
+      "hoops": ["500x350", "290x290"],
+      "default_hoop": "500x350",
+      "spm": 1200,
+      "format": "dst",
+      "source": "BAi's The Mirror (1501) specifications and manual (ibaima.com): 500 × 350 mm maximum embroidery field, 290 × 290 mm square hoop (its round 90, 120, 150 and 200/210 mm tubular hoops left out until circular fields are checked), up to 1,200 spm (850 spm on caps); reads DST and DSB (ZigZag writes DST). Untested from ZigZag.",
+      "tested": false
+    },
+    {
       "id": "commercial-dst",
       "brand": "Commercial",
       "name": "Commercial machine (DST)",
